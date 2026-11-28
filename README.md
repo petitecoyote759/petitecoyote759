@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a second year cyber security  student at the University of Warwick.<br>At the moment I am working on several projects, with the biggest being a highly secure <br>full stack messaging application that I am working on with a friend.<br><br>I find AI to be boring in personal projects, so none was used in any of these projects.
+I am a second year cyber security  student at the University of Warwick.<br>At the moment I am working on several projects, with the biggest being a highly secure <br>full stack messaging application that I am working on with a college.<br><br>I find AI to be boring in personal projects, so none was used in any of these projects.
 
 
 ## 🌐 Socials:
